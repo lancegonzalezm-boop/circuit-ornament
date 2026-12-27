@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  padding: 24px;
+  background: #0d1b2a;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.ornament {
+  position: relative;
+  width: min(90vw, 520px);
+  margin: 0 auto;
+}
+
+.ornament img {
+  display: block;
+  width: 100%;
+}
+
+.node{
+  position: absolute;
+  transform: translate(-50%, -50%);
+  aspect-ratio: 1;
+  min-width: 28px;
+  padding: 0;
+  border: 2px solid #ffd166;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.node:hover,
+.node.found {
+  background: #ffd166;
+  box-shadow: 0 0 20px #ffd166;
+}
